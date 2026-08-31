@@ -1,0 +1,268 @@
+/* =========================================
+   SPORTSYNC
+   Global Styles
+   ========================================= */
+
+
+/* ---------- RESET ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background: #ffffff;
+    color: #111111;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ---------- HEADER ---------- */
+
+.site-header {
+    width: 100%;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    min-height: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* ---------- LOGO ---------- */
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.logo span {
+    /* Sachit can finalize the brand styling */
+}
+
+
+/* ---------- NAVIGATION ---------- */
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    font-size: 0.95rem;
+}
+
+.nav-button {
+    padding: 0.7rem 1.2rem;
+    border-radius: 6px;
+}
+
+
+/* ---------- HERO ---------- */
+
+.hero {
+    width: 90%;
+    max-width: 1200px;
+    min-height: 650px;
+
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 4rem;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-label,
+.section-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    margin: 1rem 0;
+
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1.05;
+}
+
+.hero h1 span,
+.section-heading span,
+.cta h2 span {
+    /* Final brand treatment will be added later */
+}
+
+.hero-description {
+    max-width: 600px;
+    margin-bottom: 2rem;
+
+    font-size: 1.1rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+
+    padding: 0.9rem 1.5rem;
+
+    border-radius: 6px;
+
+    font-weight: 600;
+}
+
+.hero-visual {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+}
+
+.hero-placeholder {
+    width: 100%;
+    max-width: 500px;
+    min-height: 350px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px dashed #cccccc;
+    border-radius: 12px;
+}
+
+.hero-placeholder p {
+    color: #777777;
+}
+
+
+/* ---------- GENERAL SECTIONS ---------- */
+
+section {
+    padding: 100px 5%;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+.section-heading h2,
+.cta h2 {
+    margin: 1rem 0;
+
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.1;
+}
+
+
+/* ---------- PLACEHOLDER SECTIONS ---------- */
+
+.section-placeholder {
+    max-width: 1200px;
+    min-height: 200px;
+
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px dashed #cccccc;
+    border-radius: 12px;
+
+    color: #777777;
+}
+
+
+/* ---------- CTA ---------- */
+
+.cta-content {
+    max-width: 800px;
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+
+/* ---------- FOOTER ---------- */
+
+.footer {
+    padding: 50px 5%;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.copyright {
+    margin-top: 2rem;
+
+    text-align: center;
+
+    font-size: 0.85rem;
+}
+
+
+/* ---------- RESPONSIVE FOUNDATION ---------- */
+
+@media (max-width: 768px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding-top: 60px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 100%;
+    }
+}
