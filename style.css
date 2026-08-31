@@ -33,14 +33,15 @@ a {
 
 .site-header {
     width: 100%;
+    position: relative;
+    z-index: 10;
 }
 
 .navbar {
     width: 90%;
     max-width: 1200px;
-    margin: 0 auto;
-
     min-height: 80px;
+    margin: 0 auto;
 
     display: flex;
     align-items: center;
@@ -51,12 +52,13 @@ a {
 /* ---------- LOGO ---------- */
 
 .logo {
-    font-size: 1.5rem;
-    font-weight: 700;
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
 }
 
 .logo span {
-    /* Sachit can finalize the brand styling */
+    font-weight: 400;
 }
 
 
@@ -64,16 +66,38 @@ a {
 
 .nav-links {
     display: flex;
+    align-items: center;
     gap: 2rem;
 }
 
 .nav-links a {
+    position: relative;
+
     font-size: 0.95rem;
+    font-weight: 500;
+
+    transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover {
+    opacity: 0.65;
 }
 
 .nav-button {
     padding: 0.7rem 1.2rem;
+
+    border: 1px solid #111111;
     border-radius: 6px;
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    transition: all 0.2s ease;
+}
+
+.nav-button:hover {
+    background: #111111;
+    color: #ffffff;
 }
 
 
@@ -90,44 +114,45 @@ a {
     align-items: center;
     justify-content: space-between;
 
-    gap: 4rem;
+    gap: 5rem;
 }
 
 .hero-content {
     flex: 1;
+    max-width: 650px;
 }
 
 .hero-label,
 .section-label {
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 2px;
 }
 
 .hero h1 {
-    margin: 1rem 0;
+    margin: 1.2rem 0;
 
-    font-size: clamp(2.5rem, 5vw, 4.5rem);
-    line-height: 1.05;
+    font-size: clamp(2.8rem, 5vw, 4.8rem);
+    line-height: 1.02;
+    letter-spacing: -2px;
 }
 
-.hero h1 span,
-.section-heading span,
-.cta h2 span {
-    /* Final brand treatment will be added later */
+.hero h1 span {
+    font-weight: 400;
 }
 
 .hero-description {
-    max-width: 600px;
+    max-width: 580px;
     margin-bottom: 2rem;
 
     font-size: 1.1rem;
+    line-height: 1.7;
 }
 
 .hero-actions {
     display: flex;
-    gap: 1rem;
     align-items: center;
+    gap: 1rem;
 }
 
 .primary-button,
@@ -139,13 +164,36 @@ a {
     border-radius: 6px;
 
     font-weight: 600;
+
+    transition: all 0.2s ease;
 }
+
+.primary-button {
+    background: #111111;
+    color: #ffffff;
+}
+
+.primary-button:hover {
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    border: 1px solid #cccccc;
+}
+
+.secondary-button:hover {
+    border-color: #111111;
+}
+
+
+/* ---------- HERO VISUAL ---------- */
 
 .hero-visual {
     flex: 1;
 
     display: flex;
     justify-content: center;
+    align-items: center;
 }
 
 .hero-placeholder {
@@ -158,13 +206,13 @@ a {
     justify-content: center;
 
     border: 2px dashed #cccccc;
-    border-radius: 12px;
+    border-radius: 16px;
 }
 
 .hero-placeholder p {
     color: #777777;
+    font-size: 0.9rem;
 }
-
 
 /* ---------- GENERAL SECTIONS ---------- */
 
@@ -241,16 +289,29 @@ section {
 
 @media (max-width: 768px) {
 
+    .navbar {
+        min-height: 70px;
+    }
+
     .nav-links {
         display: none;
+    }
+
+    .nav-button {
+        padding: 0.6rem 1rem;
     }
 
     .hero {
         flex-direction: column;
 
+        min-height: auto;
+
         text-align: center;
 
-        padding-top: 60px;
+        padding-top: 70px;
+        padding-bottom: 70px;
+
+        gap: 3rem;
     }
 
     .hero-description {
@@ -260,9 +321,14 @@ section {
 
     .hero-actions {
         justify-content: center;
+        flex-wrap: wrap;
     }
 
     .hero-visual {
         width: 100%;
+    }
+
+    .hero-placeholder {
+        min-height: 250px;
     }
 }
